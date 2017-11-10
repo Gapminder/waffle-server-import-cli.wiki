@@ -16,6 +16,7 @@
 ```
 
 *Solution:*
+
 Try to update current version of WS-CLI:
  - `npm update -g waffle-server-import-cli`
 or
