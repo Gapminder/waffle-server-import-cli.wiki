@@ -19,6 +19,8 @@
 
 Try to update current version of WS-CLI:
  - `npm update -g waffle-server-import-cli`
+
 or
+
  - `npm uninstall -g waffle-server-import-cli`
  - `npm install -g waffle-server-import-cli`
