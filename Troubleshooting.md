@@ -6,3 +6,5 @@
   - `npm uninstall -g waffle-server-import-cli`
   - `npm install -g waffle-server-import-cli`
 1. Check your [ssh key](https://github.com/Gapminder/waffle-server-import-cli#ssh-key). It is required for working with github
+
+## Common errors
