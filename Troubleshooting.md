@@ -8,3 +8,16 @@
 1. Check your [ssh key](https://github.com/Gapminder/waffle-server-import-cli#ssh-key). It is required for working with github
 
 ## Common errors
+
+### Сhange your WS-CLI version from x.x.x to y.y.y
+
+```
+* ERROR:  Please, change your WS-CLI version from x.x.x to y.y.y
+```
+
+*Solution:*
+Try to update current version of WS-CLI:
+ - `npm update -g waffle-server-import-cli`
+or
+ - `npm uninstall -g waffle-server-import-cli`
+ - `npm install -g waffle-server-import-cli`
